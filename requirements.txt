@@ -1,0 +1,12 @@
+PyMuPDF
+Pillow
+pdfplumber
+numpy
+pdf2image
+
+python-dotenv
+
+langchain
+langchain-core
+langsmith
+langchain-google-genai

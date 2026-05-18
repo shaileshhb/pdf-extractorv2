@@ -1,0 +1,29 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "Table"
+    },
+    {
+      "id": 1,
+      "name": "Text"
+    },
+    {
+      "id": 2,
+      "name": "Image"
+    },
+    {
+      "id": 3,
+      "name": "chart"
+    },
+    {
+      "id": 4,
+      "name": "BasicTable"
+    }
+  ],
+  "info": {
+    "year": 2026,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}
